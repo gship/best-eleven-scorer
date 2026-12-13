@@ -45661,7 +45661,7 @@ break
 case 16:s=m.e!=null?19:20
 break
 case 19:s=21
-return A.k(A.rF(m,"Playing with Manager Tiles?","Are you playing with manager tiles?","Yes","No"),$async$$0)
+return A.k(A.rF(m,"Playing with Manager Tiles?","Are you playing with the ADDED TIME EXPANSION manager tiles?","Yes","No"),$async$$0)
 case 21:a=a1
 if(m.e!=null)if(a)A.cp(m,"managerTileSelectPage",t.X).aU(new A.atf(p),t.P)
 else{o=t.X
